@@ -56,3 +56,6 @@
 #### PR externo fusionado
 <img width="919" height="783" alt="image" src="https://github.com/user-attachments/assets/e1c1b054-8a50-4cbc-ba93-3bc3fa6b3e35" />
 
+### 10. GitHub Actions
+#### Ejecución de GitHub Actions
+<img width="640" height="916" alt="image" src="https://github.com/user-attachments/assets/7b13d699-6402-478d-8ba0-c09a05ba082f" />
