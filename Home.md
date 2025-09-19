@@ -53,3 +53,6 @@
 
 ### 9. Contribución externa
 
+#### PR externo fusionado
+<img width="919" height="783" alt="image" src="https://github.com/user-attachments/assets/e1c1b054-8a50-4cbc-ba93-3bc3fa6b3e35" />
+
